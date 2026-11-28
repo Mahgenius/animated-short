@@ -28,7 +28,7 @@ jobs:
       - name: Render 720p (720x1280)
         run: |
           npx remotion render src/index.ts BridgeShort out/video.mp4 \
-            --scale 0.6667 --gl=swangle --concurrency=4 \
+            --width 720 --height 1280 --gl=swangle --concurrency=4 \
             --timeout=180000 --codec h264 --crf 18
 
       - uses: actions/upload-artifact@v4
