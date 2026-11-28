@@ -86,7 +86,7 @@ const Inner: React.FC<{ id: number; kit: Kit }> = ({ id, kit }) => {
   return (
     <>
       <primitive object={world.root} dispose={null} />
-      {post}
+      {/* {post}  // disabled: composer crashes long software-GL renders */}
     </>
   );
 };
